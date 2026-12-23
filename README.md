@@ -10,7 +10,7 @@
 
 ## 다운로드와 실행
 
-1. [Releases](../../releases/latest)에서 ZIP 파일을 받습니다. (약 546MB)
+1. [Releases](../../releases/latest)에서 ZIP 파일을 받습니다. (약 530MB)
 2. 압축을 모두 풉니다.
 3. `MEKA'S City.exe`를 실행합니다.
 
